@@ -1,4 +1,4 @@
-<!doctype html>
++<!doctype html>
 <html lang="zh-Hant"><head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -540,6 +540,10 @@ header.hero .hero-rail-scene {opacity:.22}
 .station-label-icon {display:block;flex-shrink:0;color:var(--terracotta-dark)}
 header.hero .journey-route {color:var(--terracotta-dark);opacity:.20}
 @media(max-width:600px) {header.hero .journey-route {opacity:.18}}
+
+/* Christmas project cover screenshot. */
+#christmas-party-project .christmas-project-preview{position:relative;display:block;aspect-ratio:4/3;background:#103b32;color:#fff3d8;text-decoration:none}
+#christmas-party-project .christmas-project-preview:focus-visible{outline:3px solid var(--terracotta-dark);outline-offset:5px}
 </style>
 </head>
 <body>
@@ -635,7 +639,7 @@ header.hero .journey-route {color:var(--terracotta-dark);opacity:.20}
           <div class="stat-label">教育訓練場次</div>
         </div>
         <div class="stat-card reveal">
-          <div class="stat-number" data-target="4" data-suffix="">4</div>
+          <div class="stat-number" data-target="5" data-suffix="">5</div>
           <div class="stat-label">個人專案作品</div>
         </div>
         <div class="stat-card reveal">
@@ -851,6 +855,37 @@ header.hero .journey-route {color:var(--terracotta-dark);opacity:.20}
             </div>
             <a class="project-link" href="island-roaming.html">閱讀設計案例 <svg class="project-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
             <a class="project-link" style="margin-left:20px" href="https://startina803.github.io/IsandRoaming-front/#/" target="_blank" rel="noopener">Live Demo <svg class="project-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><path d="M6 18 18 6M6 6h12v12" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          </div>
+        </div>
+      </div>
+
+
+      <div class="project-item reveal" id="christmas-party-project">
+        <div class="project-header">
+          <h3>Christmas Party｜聖誕派對互動網站</h3>
+          <div class="date">2026/12</div>
+        </div>
+        <div class="project-row">
+          <a class="project-img-wrap christmas-project-preview" href="https://startina803.github.io/christmas-party/" target="_blank" rel="noopener noreferrer" aria-label="開啟 Christmas Party 聖誕派對互動網站（另開視窗）">
+            <img src="screens/christmas-party.png" alt="Christmas Party 聖誕派對互動網站首頁" width="1440" height="900" decoding="async" loading="lazy">
+          </a>
+          <div class="project-content">
+            <p class="desc">為聖誕聚會設計的互動活動網站，將活動資訊、聖誕樹裝飾與祝福分享串成完整體驗，讓參與者一起點亮共享的聖誕森林。</p>
+            <div class="stack-block">
+              <b>設計判斷與實作</b>
+              <p><strong>體驗流程：</strong>從活動介紹引導至裝飾、發布與拆禮物；以可自選、拖曳的飾品增加參與感，並用禮物揭曉呈現彼此的祝福。</p>
+              <p><strong>視覺與互動：</strong>以森林綠、金色與積雪建立節慶氛圍，迭代導覽提示、直式祝福卡與圖片下載位置，兼顧桌機及手機操作。</p>
+              <p><strong>AI 協作與落地：</strong>我負責需求定義、視覺方向與操作回饋，透過 AI 協作完成前端實作；以 GitHub Pages 發布網站，串接 Apps Script 與 Google Sheets 儲存共享資料，並保留個人草稿與拆禮物紀錄。</p>
+            </div>
+            <div class="tags">
+              <span class="tag-pill">互動設計</span>
+              <span class="tag-pill">HTML / CSS / JavaScript</span>
+              <span class="tag-pill">AI 協作</span>
+              <span class="tag-pill">Apps Script</span>
+              <span class="tag-pill">Google Sheets</span>
+              <span class="tag-pill">GitHub Pages</span>
+            </div>
+            <a class="project-link" href="https://startina803.github.io/christmas-party/" target="_blank" rel="noopener noreferrer">體驗聖誕派對網站 <svg class="project-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><path d="M6 18 18 6M6 6h12v12" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
           </div>
         </div>
       </div>
@@ -1305,3 +1340,4 @@ header.hero .journey-route {color:var(--terracotta-dark);opacity:.20}
 
 </script>
 </body></html>
+
